@@ -4,8 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101f35">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://pdftoolspro.cloud/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Red Arrow Tools | Free Online PDF, Image and Document Tools">
+<meta property="og:description" content="Practical browser-based tools for PDF, image, spreadsheet and document tasks.">
+<meta property="og:url" content="https://pdftoolspro.cloud/">
 
-<meta name="description" content="Red Arrow Tools offers free online PDF, image, Excel and document converters. Merge PDF, split PDF, compress images and convert files securely in your browser.">
+<meta name="description" content="Use Red Arrow Tools for practical PDF, image, spreadsheet and document tasks. Merge and split PDF files, convert images, adjust image dimensions, work with CSV and Excel files, create PDFs from text, and format JSON in your browser.">
 
 <meta name="google-adsense-account" content="ca-pub-9690166365710471">
 
@@ -13,6 +19,16 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"Red Arrow Tools",
+  "url":"https://pdftoolspro.cloud/",
+  "description":"Browser-based PDF, image, spreadsheet and document utilities.",
+  "publisher":{"@type":"Organization","name":"Red Arrow Business Growth"}
+}
+</script>
 
 <!-- Google AdSense: Auto Ads -->
 <script async
@@ -393,6 +409,23 @@ footer p {
  line-height:1.8;
 }
 
+
+.content-section{margin:48px 0;padding:30px;background:#fff;border:1px solid var(--line);border-radius:15px}
+.content-section h2{font-size:25px;margin:0 0 12px;color:var(--navy)}
+.content-section h3{font-size:17px;margin:22px 0 7px;color:var(--navy)}
+.content-section p,.content-section li{font-size:14px;line-height:1.85;color:var(--muted)}
+.content-section ul,.content-section ol{padding-left:22px}
+.content-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.content-card{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:18px}
+.content-card h3{margin:0 0 7px}
+.content-card p{margin:0}
+.contents-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.contents-nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:bold;padding:8px 11px;border:1px solid #ffffff55;border-radius:7px}
+.contents-nav a:hover{background:#ffffff18}
+.skip-link{position:absolute;left:-9999px;top:auto}
+.skip-link:focus{left:12px;top:12px;z-index:1000;background:#fff;padding:10px;color:#111}
+@media(max-width:600px){.content-section{padding:20px;margin:30px 0}.content-section h2{font-size:22px}}
+
 @media(max-width:600px) {
  .nav {padding:17px}
  .nav nav {gap:12px}
@@ -410,6 +443,7 @@ footer p {
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header>
 
@@ -422,6 +456,10 @@ RED <span>ARROW</span> TOOLS
 
 <nav>
 <a href="#tools">Tools</a>
+<a href="#how-to">How to Use</a>
+<a href="#guides">Guides</a>
+<a href="#faq">FAQ</a>
+<a href="#about">About</a>
 <a href="privacy.html">Privacy</a>
 <a href="contact.html">Contact</a>
 </nav>
@@ -458,7 +496,11 @@ oninput="filterTools()"
 
 </header>
 
-<main class="wrap" id="tools">
+<main class="wrap" id="main-content">
+
+<section class="content-section" aria-label="Welcome"><h2>Useful tools for everyday files</h2><p>Red Arrow Tools is a browser-based collection of utilities for common document and image tasks. You can combine PDF files, extract selected pages, convert a PDF page to an image, adjust image dimensions, convert spreadsheet formats, create a PDF from text, and format JSON. Choose the tool that matches your task and read its instructions before processing a file.</p><p>Most tools work directly in your browser. The files you select are processed on your device by the page scripts; they are not intentionally uploaded to a Red Arrow file-processing server. Your browser, device, extensions, internet connection and third-party libraries may still process technical information. Keep a backup of important originals.</p></section>
+
+<section class="content-section" id="how-to"><h2>How to use Red Arrow Tools</h2><ol><li><strong>Choose a tool.</strong> Browse the tool cards or use the search box to find a PDF, image, spreadsheet, document or utility tool.</li><li><strong>Select your file.</strong> Choose the supported file type shown in the tool workspace. Some tools accept multiple files.</li><li><strong>Set the options.</strong> For example, enter page numbers for PDF extraction or dimensions for image resizing.</li><li><strong>Process the file.</strong> Keep this browser tab open while the task runs. Large files may take longer and need more device memory.</li><li><strong>Download and check the result.</strong> Open the output, check its content and formatting, and keep your original file until you are satisfied.</li></ol><p>If a file does not work, check that it is not damaged or password-protected, confirm that its format is supported, and try a smaller file or an up-to-date browser.</p></section>
 
 <div class="head">
 <div>
@@ -499,7 +541,7 @@ oninput="filterTools()"
 <button class="tool" data-cat="Excel" data-name="pdf to excel spreadsheet text" onclick="openTool('pdfexcel')">
 <span class="ico">📊</span>
 <h3>PDF to Excel</h3>
-<p>Extract selectable PDF text into Excel.</p>
+<p>Extract selectable PDF text into an Excel workbook.</p>
 </button>
 
 <button class="tool" data-cat="Image" data-name="jpg to png image convert" onclick="openTool('jpgpng')">
@@ -564,13 +606,7 @@ oninput="filterTools()"
 
 </div>
 
-<!-- AdSense Auto Ads can place ads automatically.
-     This area is reserved for future manual ad units. -->
 
-<div class="ad">
-<span class="ad-label">ADVERTISEMENT</span>
-Advertisement space
-</div>
 
 <section class="panel" id="panel">
 
@@ -599,6 +635,25 @@ Very large files require sufficient device memory.
 </p>
 
 </section>
+
+<section class="content-section" id="guides"><h2>PDF, image and document guides</h2><p>These practical notes explain what each group of tools does, how to prepare files and what to review after processing.</p><div class="content-grid">
+<article class="content-card"><h3>Working with PDF files</h3><p>Use Merge PDF to combine two or more documents in the order selected. Use Split PDF to extract page numbers or ranges, such as 1,3-5. PDF to JPG exports one selected page as an image. PDF to Excel extracts selectable text into a spreadsheet; it does not reliably reconstruct complex tables or scanned pages.</p></article>
+<article class="content-card"><h3>Choosing an image format</h3><p>JPG is commonly used for photographs and usually creates smaller files. PNG is useful when sharp edges or transparency matter. WEBP can provide efficient web images. Converting formats may change transparency, image quality or file size, so review the output before publishing it.</p></article>
+<article class="content-card"><h3>Resizing and compressing images</h3><p>Image Resizer changes pixel width and height. Image Compressor adjusts JPEG quality to reduce file size. Image Size Adjuster tries different JPEG quality levels to approach a target size, but cannot guarantee an exact file size. Keep a copy of the original image.</p></article>
+<article class="content-card"><h3>Using spreadsheet converters</h3><p>CSV to Excel creates an XLSX workbook from a CSV file. Excel to CSV exports the first worksheet only. CSV files do not preserve all spreadsheet formatting, formulas, charts or multiple worksheets. Check delimiters, dates and special characters after conversion.</p></article>
+<article class="content-card"><h3>Creating a PDF from text</h3><p>TXT to PDF places plain text into a downloadable PDF. It is intended for simple text documents, not advanced page layouts. Review line wrapping, page breaks and special characters in the generated document.</p></article>
+<article class="content-card"><h3>Formatting JSON</h3><p>JSON Formatter checks whether pasted text is valid JSON and displays it with indentation. If the input is invalid, the tool reports a parsing error. Formatting changes whitespace and indentation, not the underlying data values.</p></article>
+</div></section>
+<section class="content-section" id="faq"><h2>Frequently asked questions</h2>
+<h3>Do I need to register?</h3><p>No account is required for the tools currently provided on this page.</p>
+<h3>Are my files uploaded to Red Arrow Tools?</h3><p>The current browser-based tools are designed to process selected file contents locally on your device. The page does not intentionally send selected document contents to a Red Arrow file-processing server. Hosting providers, content delivery networks, browser extensions and your device may still handle technical request information.</p>
+<h3>Can I use these tools on a phone?</h3><p>The website is designed to adapt to desktop, tablet and mobile browser screens. Processing large documents may work better on a device with more available memory.</p>
+<h3>Why did my PDF or image fail?</h3><p>The file may be damaged, encrypted, unusually large, unsupported or contain features the browser library cannot process. Try a different supported file or a smaller copy. Do not remove password protection unless you are authorized to do so.</p>
+<h3>Does PDF to Excel recreate tables?</h3><p>No. This tool extracts selectable PDF text into an Excel workbook. It is not an advanced table-recognition or OCR service, and scanned pages may not produce useful text.</p>
+<h3>Will image compression reach my exact target size?</h3><p>Not always. The Image Size Adjuster tries a range of JPEG quality settings and may not reach the requested size for every image. The resulting dimensions and visual quality can vary.</p>
+<h3>Should I delete my original file after conversion?</h3><p>No. Keep your original until you have opened and checked the downloaded result. Avoid relying on a converted file without verifying its content.</p>
+</section>
+<section class="content-section" id="about"><h2>About Red Arrow Tools</h2><p>Red Arrow Tools is a web-based utility platform by Red Arrow Business Growth. It brings together straightforward tools for common PDF, image, spreadsheet and text tasks in one place. The aim is to make everyday file operations easier to understand by presenting clear instructions, supported formats and practical limitations alongside each tool.</p><p>The tools are intended for general productivity. They are not a substitute for specialist document conversion, OCR, archival, legal or accessibility services. Results depend on the source file, browser capabilities, device memory and the libraries used by the website. Visitors should always review downloaded files before relying on them.</p><p>For questions, feedback or reports about a tool, visit our <a href="contact.html">Contact page</a>. For information about data handling, read our <a href="privacy.html">Privacy Policy</a>.</p></section>
 
 <h2 class="section-title">Designed for Simple, Private File Work</h2>
 
@@ -640,12 +695,17 @@ Use the platform on desktop, tablet or mobile browsers.
 Convert. Create. Compress. Simplify.
 </p>
 
+<a href="#tools">Tools</a>
+<a href="#how-to">How to Use</a>
+<a href="#guides">Guides</a>
+<a href="#faq">FAQ</a>
+<a href="#about">About Us</a>
 <a href="privacy.html">Privacy Policy</a>
 <a href="terms.html">Terms & Conditions</a>
 <a href="contact.html">Contact Us</a>
 
 <p style="font-size:11px;color:#aab7c8;margin-top:20px">
-© 2026 Red Arrow Tools. All rights reserved.
+© <span id="year">2026</span> Red Arrow Tools. All rights reserved.
 </p>
 
 </footer>
@@ -668,6 +728,8 @@ if(window.pdfjsLib) {
 }
 
 let current='';
+const yearElement=document.getElementById('year');
+if(yearElement) yearElement.textContent=new Date().getFullYear();
 
 const $=id=>document.getElementById(id);
 
